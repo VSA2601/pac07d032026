@@ -1,0 +1,32 @@
+# Define a Robot class using OOP
+class Robot:
+    def __init__(self, name, creator, purpose):
+        # Constructor to initialize attributes
+        self.name = name
+        self.creator = creator
+        self.purpose = purpose
+
+    def introduce(self):
+        # Method to introduce the robot
+        print(f"Hello! I am {self.name}.")
+        print(f"I was created by {self.creator}.")
+        print(f"My purpose is {self.purpose}.")
+
+    def abilities(self):
+        # Method to describe abilities
+        print("Here are some of the things I can do:")
+        print("- Play like a friend")
+        print("- Help with Kitchen Tasks")
+        print("- Help to take down stress")
+        print("- Behave like a brother")
+
+# Create an object (instance) of Robot
+robo3o = Robot(
+    name="robo3o",
+    creator="Aahil",
+    purpose="Engage like a family"
+)
+
+# Call methods to introduce the robot
+robo3o.introduce()
+robo3o.abilities()
